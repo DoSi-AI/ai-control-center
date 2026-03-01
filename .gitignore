@@ -1,0 +1,17 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# IDE
+.vs/
+.vscode/
+*.swp
+
+# Env
+.env.local
+.env

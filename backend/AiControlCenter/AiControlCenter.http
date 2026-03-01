@@ -1,0 +1,6 @@
+@AiControlCenter_HostAddress = http://localhost:5299
+
+GET {{AiControlCenter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
